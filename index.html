@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Incredible Itihasa | Ancient Indian History</title>
+    <style>
+        /* Global Styles & Color Palette */
+        :root {
+            --primary-color: #FF6F00; /* Deep Saffron */
+            --secondary-color: #FFB300; /* Amber Gold */
+            --dark-color: #1A1A24; /* Charcoal Dark */
+            --light-color: #FFFDF9; /* Warm Off-White */
+            --text-muted: #555;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Georgia', serif;
+        }
+
+        body {
+            background-color: var(--light-color);
+            color: var(--dark-color);
+            line-height: 1.6;
+        }
+
+        /* Header & Navigation */
+        header {
+            background: linear-gradient(135deg, var(--dark-color) 0%, #2c1a04 100%);
+            border-bottom: 4px solid var(--secondary-color);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .logo {
+            color: var(--secondary-color);
+            font-size: 24px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+        }
+
+        .nav-links li {
+            margin-left: 25px;
+        }
+
+        .nav-links a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 16px;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--secondary-color);
+        }
+
+        /* Hero Banner */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.7)), 
+                        url('https://images.unsplash.com/photo-1605649487212-47bdab064df7?auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover;
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #fff;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+            color: var(--secondary-color);
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+        }
+
+        .hero p {
+            font-size: 20px;
+            max-width: 700px;
+            font-style: italic;
+        }
+
+        /* Main Content Container */
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 40px;
+            position: relative;
+            color: var(--primary-color);
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 3px;
+            background-color: var(--secondary-color);
+            margin: 10px auto 0;
+        }
+
+        /* Epics Grid Section */
+        .epics-grid {
+            display: flex;
+            gap: 30px;
+            margin-bottom: 60px;
+            flex-wrap: wrap;
+        }
+
+        .epic-card {
+            flex: 1;
+            min-width: 300px;
+            background: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-top: 5px solid var(--primary-color);
+            transition: transform 0.3s ease;
+        }
+
+        .epic-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .epic-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .epic-content {
+            padding: 25px;
+        }
+
+        .epic-content h3 {
+            font-size: 24px;
+            color: var(--dark-color);
+            margin-bottom: 15px;
+        }
+
+        /* History Timeline/Flex Section */
+        .history-row {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+
+        .history-row:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .history-text {
+            flex: 1;
+        }
+
+        .history-text h3 {
+            font-size: 28px;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        .history-img-wrapper {
+            flex: 1;
+        }
+
+        .history-img-wrapper img {
+            width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark-color);
+            color: #fff;
+            text-align: center;
+            padding: 30px 20px;
+            border-top: 4px solid var(--primary-color);
+            margin-top: 40px;
+        }
+
+        footer p {
+            font-size: 14px;
+            color: #aaa;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+                gap: 15px;
+            }
+            .nav-links li {
+                margin: 0 10px;
+            }
+            .hero h1 {
+                font-size: 32px;
+            }
+            .history-row, .history-row:nth-child(even) {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">🔱 Itihasa</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#epics">The Epics</a></li>
+                <li><a href="#vedic">Vedic Era</a></li>
+                <li><a href="#golden-age">Golden Age</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>The Eternal History of India</h1>
+        <p>Explore the timeless wisdom, legendary epics, and glorious civilizations of ancient Bharat.</p>
+    </section>
+
+    <main class="container">
+
+        <section id="epics">
+            <h2 class="section-title">The Maha Puranas & Epics</h2>
+            <div class="epics-grid">
+                
+                <div class="epic-card">
+                    <img src="https://images.unsplash.com/photo-1614091635613-2dbe76e33917?auto=format&fit=crop&w=600&q=80" alt="Ramayana Temple Art" class="epic-image">
+                    <div class="epic-content">
+                        <h3>The Ramayana</h3>
+                        <p>Composed by Sage Valmiki, the Ramayana is the journey of Prince Rama, the epitome of righteousness (Dharma). It teaches devotion, duty, and the ultimate victory of light over darkness through the rescue of Goddess Sita and the defeat of Ravana.</p>
+                    </div>
+                </div>
+
+                <div class="epic-card">
+                    <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=600&q=80" alt="Chariot Mahabharat Symbolism" class="epic-image">
+                    <div class="epic-content">
+                        <h3>The Mahabharata</h3>
+                        <p>The longest epic poem ever written, penned by Sage Vyasa. It weaves a complex tale of dynastic conflict between the Pandavas and Kauravas, housing the profound philosophy of the <strong>Bhagavad Gita</strong>, spoken by Lord Krishna on the battlefield of Kurukshetra.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <hr style="border: 0; height: 1px; background: #e0e0e0; margin-bottom: 60px;">
+
+        <section id="vedic">
+            <h2 class="section-title">Eras of Civilization</h2>
+
+            <div class="history-row">
+                <div class="history-text">
+                    <h3>The Vedic Period (c. 1500 – 500 BCE)</h3>
+                    <p>The foundational era of Indian culture saw the composition of the four sacred Vedas: Rigveda, Samaveda, Yajurveda, and Atharveda. This period laid down the philosophical foundations of Hinduism, focusing on rituals,宇宙 (cosmic order), and the deep spiritual dialogues found within the Upanishads.</p>
+                </div>
+                <div class="history-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1609137144813-09028bf29e61?auto=format&fit=crop&w=600&q=80" alt="Ancient Indian Scriptures">
+                </div>
+            </div>
+
+            <div class="history-row" id="golden-age">
+                <div class="history-text">
+                    <h3>The Golden Age: Gupta & Maurya Empires</h3>
+                    <p>Ancient India witnessed unmatched breakthroughs in science, mathematics, and art. Under emperors like Ashoka the Great and Chandragupta, the subcontinent was unified, trade flourished via the Silk Road, and concepts like zero, metallurgy, and universities like Nalanda came to life.</p>
+                </div>
+                <div class="history-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1566552881560-0be862a7c445?auto=format&fit=crop&w=600&q=80" alt="Ancient Indian Architecture">
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Incredible Itihasa. Designed to celebrate the heritage of Bharat.</p>
+    </footer>
+
+</body>
+</html>
